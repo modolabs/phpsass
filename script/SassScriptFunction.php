@@ -201,7 +201,7 @@ class SassScriptFunction
     return $match;
   }
 
-  public static function extractArgs($string, $include_null = TRUE, $context)
+  public static function extractArgs($string, $include_null = TRUE, $context = null)
   {
     $args = array();
     $arg = '';
