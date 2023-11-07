@@ -70,6 +70,11 @@ class SassNumber extends SassLiteral
   private $denominatorUnits = array();
 
   /**
+   * @var string|null units string
+   */
+  private $units;
+
+  /**
    * @var boolean whether this number is in an expression or a literal number
    * Used to determine whether division should take place
    */
@@ -389,7 +394,7 @@ class SassNumber extends SassLiteral
       print (" ");
       print (" <br> ");
       print ("ROW3 : ");
-      print_r($toUnits); 
+      print_r($toUnits);
       print (" :(toUnits)");
       print_r($toUnits[$i]);
       print (" :(toUnits[i]) ");
