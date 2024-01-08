@@ -19,6 +19,7 @@ require_once 'SassLiteral.php';
  * @package      PHamlP
  * @subpackage  Sass.script.literals
  */
+#[AllowDynamicProperties]
 class SassNumber extends SassLiteral
 {
   /**
@@ -68,11 +69,6 @@ class SassNumber extends SassLiteral
    * @var array denominator units of this number
    */
   private $denominatorUnits = array();
-
-  /**
-   * @var string|null units string
-   */
-  private $units;
 
   /**
    * @var boolean whether this number is in an expression or a literal number
