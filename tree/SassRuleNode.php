@@ -100,7 +100,9 @@ class SassRuleNode extends SassNode
     $properties = array();
 
     foreach ($this->children as $child) {
-      $child->parent = $this;
+      if ($child instanceof SassNode) {
+        $child->parent = $this;
+      }
       if ($child instanceof SassRuleNode) {
         $rules .= $child->render();
       } else {

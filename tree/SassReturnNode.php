@@ -80,6 +80,11 @@ class SassReturnNode extends SassNode
 
 class SassReturn extends Exception
 {
+  /**
+   * @var mixed the value returned by the @return directive
+   */
+  public $value;
+
   public function __construct($value)
   {
     $this->value = $value;
