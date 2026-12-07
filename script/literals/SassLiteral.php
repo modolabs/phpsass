@@ -74,7 +74,7 @@ abstract class SassLiteral
    */
   public function toBoolean()
   {
-    return (boolean) $this->value || $this->value === null;
+    return (bool) $this->value || $this->value === null;
   }
 
   /**
